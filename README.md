@@ -252,4 +252,4 @@ pytest
 
 ---
 
-**Universal Unity** - Рай для человека-разработчика 🚀
+**Universal Unity** - Рай для человека-разработчика от Viktoriya Gonchar🚀
